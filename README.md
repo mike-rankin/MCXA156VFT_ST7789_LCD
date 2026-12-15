@@ -4,6 +4,8 @@ An animated LiPo battery gauge for the NXP **MCXA156VFT** (Arm Cortex-M33), draw
 
 The screen shows a battery that fills and drains, with the charge percentage, the voltage and a colour-coded status.
 
+<img src="images/battery_display.jpg" alt="Battery gauge on the ST7789 display showing 91% charge and 4.12 V, on an NXP MCXA156VFT dev board" width="360">
+
 > **Note:** the voltage is currently simulated. The demo sweeps from 3.30 V to 4.20 V and back; it does not read a real battery yet. See [Using a real battery reading](#using-a-real-battery-reading).
 
 ## What it does
